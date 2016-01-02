@@ -1,1 +1,0 @@
-[XingProfile](https://www.xing.com/profile/Lars_Gaubisch)
